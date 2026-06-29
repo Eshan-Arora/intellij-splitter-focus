@@ -1,0 +1,39 @@
+<idea-plugin>
+  <id>com.splitterfocus</id>
+  <name>Splitter Focus by Index</name>
+  <version>1.0.0</version>
+  <vendor>Eshan Arora</vendor>
+
+  <description><![CDATA[
+    Adds VS Code-style "Focus Nth Editor Group" actions to IntelliJ.<br/>
+    Provides actions <b>Focus Splitter 1..9</b> that focus the Nth editor split pane
+    (1-indexed, ordered left-to-right). Bind them to your preferred shortcuts in
+    Settings | Keymap. If the next index doesn't exist yet, the last pane is split
+    to create it.
+  ]]></description>
+
+  <idea-version since-build="261"/>
+
+  <depends>com.intellij.modules.platform</depends>
+
+  <actions>
+    <action id="FocusSplitter1" class="com.splitterfocus.FocusSplitterAction"
+            text="Focus Splitter 1" description="Focus editor split pane 1 (leftmost)"/>
+    <action id="FocusSplitter2" class="com.splitterfocus.FocusSplitterAction"
+            text="Focus Splitter 2" description="Focus editor split pane 2"/>
+    <action id="FocusSplitter3" class="com.splitterfocus.FocusSplitterAction"
+            text="Focus Splitter 3" description="Focus editor split pane 3"/>
+    <action id="FocusSplitter4" class="com.splitterfocus.FocusSplitterAction"
+            text="Focus Splitter 4" description="Focus editor split pane 4"/>
+    <action id="FocusSplitter5" class="com.splitterfocus.FocusSplitterAction"
+            text="Focus Splitter 5" description="Focus editor split pane 5"/>
+    <action id="FocusSplitter6" class="com.splitterfocus.FocusSplitterAction"
+            text="Focus Splitter 6" description="Focus editor split pane 6"/>
+    <action id="FocusSplitter7" class="com.splitterfocus.FocusSplitterAction"
+            text="Focus Splitter 7" description="Focus editor split pane 7"/>
+    <action id="FocusSplitter8" class="com.splitterfocus.FocusSplitterAction"
+            text="Focus Splitter 8" description="Focus editor split pane 8"/>
+    <action id="FocusSplitter9" class="com.splitterfocus.FocusSplitterAction"
+            text="Focus Splitter 9" description="Focus editor split pane 9"/>
+  </actions>
+</idea-plugin>
