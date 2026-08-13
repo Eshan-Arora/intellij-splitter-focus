@@ -1,15 +1,17 @@
 <idea-plugin>
   <id>com.splitterfocus</id>
-  <name>Splitter Focus by Index</name>
-  <version>1.0.0</version>
+  <name>VS Code Navigation Helpers</name>
+  <version>1.1.0</version>
   <vendor>Eshan Arora</vendor>
 
   <description><![CDATA[
-    Adds VS Code-style "Focus Nth Editor Group" actions to IntelliJ.<br/>
+    Adds VS Code-style navigation actions to IntelliJ.<br/>
     Provides actions <b>Focus Splitter 1..9</b> that focus the Nth editor split pane
     (1-indexed, ordered left-to-right). Bind them to your preferred shortcuts in
     Settings | Keymap. If the next index doesn't exist yet, the last pane is split
-    to create it.
+    to create it.<br/>
+    Also provides <b>Toggle Bottom Tool Window</b>, which treats bottom-anchored
+    tool windows as one panel and restores the last one when reopened.
   ]]></description>
 
   <idea-version since-build="261"/>
@@ -17,6 +19,11 @@
   <depends>com.intellij.modules.platform</depends>
 
   <actions>
+    <action id="ToggleBottomToolWindow" class="com.splitterfocus.ToggleBottomToolWindowAction"
+            text="Toggle Bottom Tool Window"
+            description="Hide visible bottom tool windows or restore the last one">
+      <keyboard-shortcut keymap="Visual Studio OSX" first-keystroke="meta J"/>
+    </action>
     <action id="FocusSplitter1" class="com.splitterfocus.FocusSplitterAction"
             text="Focus Splitter 1" description="Focus editor split pane 1 (leftmost)"/>
     <action id="FocusSplitter2" class="com.splitterfocus.FocusSplitterAction"

@@ -1,7 +1,18 @@
-# Splitter Focus by Index
+# VS Code Navigation Helpers
 
-An IntelliJ plugin that focuses editor split panes by index, the way VS Code's
-"Focus Nth Editor Group" works.
+An IntelliJ plugin that adds a few VS Code-style navigation actions.
+
+## Toggle bottom tool window
+
+`Toggle Bottom Tool Window` treats all bottom-anchored IntelliJ tool windows as
+one conceptual panel. If any bottom tool window is visible, the action hides the
+bottom area. Otherwise, it restores the last bottom tool window hidden through
+the action. Terminal is the first-use fallback.
+
+This action is intended for VS Code's `Cmd+J` muscle memory without making the
+shortcut Terminal-specific.
+
+## Splitter focus by index
 
 IntelliJ ships `Goto Next Splitter` / `Goto Previous Splitter`, which only cycle
 through panes. There's no built-in way to jump straight to, say, the third
@@ -42,7 +53,7 @@ cp splitter-focus.jar "$HOME/Library/Application Support/JetBrains/<IDE><version
 ```
 
 Restart the IDE, then assign shortcuts under **Settings | Keymap** (search for
-"Focus Splitter").
+"Toggle Bottom Tool Window" or "Focus Splitter").
 
 ## License
 
